@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARKA 87 C.A — Ingeniería · Construcción · Climatización Industrial</title>
+<meta name="description" content="Inversiones ARKA 87 C.A — Constructora industrial, climatización y automatización en Venezuela. Cobertura nacional. Solicita tu presupuesto por WhatsApp.">
+<meta property="og:title" content="ARKA 87 — Ingeniería y Construcción Industrial">
+<meta property="og:type" content="website">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #061224;
+    color: #e8eef5;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-display { font-family: 'Saira Condensed', sans-serif; letter-spacing: -0.01em; }
+  .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+  .text-naranja { color: #F4A82C; }
+  .text-azul-claro { color: #2B7FBE; }
+  .bg-naranja { background-color: #F4A82C; }
+  .bg-azul-oscuro { background-color: #0E2A47; }
+  .border-naranja { border-color: #F4A82C; }
+
+  .blueprint-grid {
+    background-image: 
+      linear-gradient(rgba(43, 127, 190, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(43, 127, 190, 0.07) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  .hero-bg {
+    background: 
+      radial-gradient(ellipse at 75% 25%, rgba(43, 127, 190, 0.25) 0%, transparent 55%),
+      radial-gradient(ellipse at 15% 85%, rgba(244, 168, 44, 0.15) 0%, transparent 50%),
+      linear-gradient(180deg, #061224 0%, #0E2A47 50%, #061224 100%);
+  }
+
+  @keyframes scan {
+    0% { transform: translateY(-10vh); opacity: 0; }
+    10%, 90% { opacity: 1; }
+    100% { transform: translateY(100vh); opacity: 0; }
+  }
+  .scan-line {
+    position: absolute; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, #F4A82C 50%, transparent);
+    animation: scan 8s linear infinite;
+    pointer-events: none; opacity: 0.4;
+  }
+
+  @keyframes pulse-dot {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(244, 168, 44, 0.7); }
+    50% { box-shadow: 0 0 0 12px rgba(244, 168, 44, 0); }
+  }
+  .pulse-dot { animation: pulse-dot 2s infinite; }
+
+  @keyframes pulse-wa {
+    0%, 100% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4), 0 0 0 0 rgba(37, 211, 102, 0.5); }
+    50% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4), 0 0 0 16px rgba(37, 211, 102, 0); }
+  }
+
+  .btn-primary {
+    background: #F4A82C;
+    color: #0E2A47;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    font-family: 'Saira Condensed', sans-serif;
+    letter-spacing: 0.05em;
+    border: 2px solid #F4A82C;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .btn-primary:hover {
+    background: #ffc56b;
+    border-color: #ffc56b;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(244, 168, 44, 0.4);
+  }
+  .btn-secondary {
+    background: transparent;
+    color: #fff;
+    border: 2px solid rgba(255,255,255,0.3);
+    transition: all 0.3s ease;
+    font-family: 'Saira Condensed', sans-serif;
+    letter-spacing: 0.05em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .btn-secondary:hover {
+    border-color: #F4A82C;
+    color: #F4A82C;
+    background: rgba(244, 168, 44, 0.05);
+  }
+
+  .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease, transform 0.8s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.15s; }
+  .reveal-delay-2 { transition-delay: 0.3s; }
+
+  .service-card {
+    background: linear-gradient(180deg, rgba(22, 61, 104, 0.4) 0%, rgba(14, 42, 71, 0.6) 100%);
+    border: 1px solid rgba(43, 127, 190, 0.2);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: ''; position: absolute; top: 0; left: 0;
+    width: 4px; height: 0; background: #F4A82C;
+    transition: height 0.5s ease;
+  }
+  .service-card:hover::before { height: 100%; }
+  .service-card:hover {
+    border-color: rgba(244, 168, 44, 0.6);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px -15px rgba(0,0,0,0.5);
+  }
+  .service-card .icon-wrap { transition: all 0.4s ease; }
+  .service-card:hover .icon-wrap {
+    background: #F4A82C !important;
+    color: #0E2A47 !important;
+    transform: rotate(-8deg) scale(1.1);
+  }
+
+  .project-card { overflow: hidden; position: relative; cursor: pointer; }
+  .project-card img { transition: transform 0.6s ease; width: 100%; height: 100%; object-fit: cover; }
+  .project-card:hover img { transform: scale(1.1); }
+  .project-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 30%, rgba(6, 18, 36, 0.95) 100%);
+    display: flex; align-items: flex-end; padding: 1.5rem;
+  }
+  .project-tag {
+    position: absolute; top: 1rem; left: 1rem;
+    background: #F4A82C; color: #0E2A47;
+    font-size: 10px; font-weight: 700; padding: 4px 10px;
+    text-transform: uppercase; letter-spacing: 0.1em;
+    font-family: 'Saira Condensed', sans-serif;
+  }
+
+  .form-input {
+    background: rgba(6, 18, 36, 0.6);
+    border: 1px solid rgba(43, 127, 190, 0.3);
+    color: #fff;
+    transition: all 0.3s;
+    width: 100%;
+  }
+  .form-input:focus {
+    outline: none;
+    border-color: #F4A82C;
+    background: rgba(6, 18, 36, 0.9);
+    box-shadow: 0 0 0 3px rgba(244, 168, 44, 0.15);
+  }
+  .form-input::placeholder { color: rgba(232, 238, 245, 0.3); }
+  .form-label {
+    font-family: 'Saira Condensed', sans-serif;
+    font-weight: 600; letter-spacing: 0.1em;
+    text-transform: uppercase; font-size: 12px;
+    color: #F4A82C;
+  }
+
+  .map-dot {
+    position: absolute; width: 10px; height: 10px;
+    background: #F4A82C; border-radius: 50%;
+    transform: translate(-50%, -50%); cursor: pointer;
+    z-index: 5;
+  }
+  .map-dot::before {
+    content: ''; position: absolute; inset: -8px;
+    border-radius: 50%; border: 2px solid #F4A82C;
+    animation: pulse-ring 2.5s infinite;
+  }
+  .map-dot .label {
+    position: absolute; bottom: 18px; left: 50%;
+    transform: translateX(-50%); white-space: nowrap;
+    background: #0E2A47; color: #F4A82C;
+    padding: 4px 8px; font-size: 10px; font-weight: 600;
+    border-left: 2px solid #F4A82C;
+    opacity: 0; transition: opacity 0.3s;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .map-dot:hover .label { opacity: 1; }
+  @keyframes pulse-ring {
+    0% { transform: scale(0.7); opacity: 1; }
+    100% { transform: scale(2.5); opacity: 0; }
+  }
+
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .marquee-track { animation: marquee 35s linear infinite; }
+
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #061224; }
+  ::-webkit-scrollbar-thumb { background: #2B7FBE; border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: #F4A82C; }
+
+  .mobile-menu {
+    transform: translateX(100%); transition: transform 0.4s ease;
+  }
+  .mobile-menu.open { transform: translateX(0); }
+
+  .toast {
+    position: fixed; bottom: 100px; right: 24px;
+    background: #0E2A47; border-left: 4px solid #F4A82C;
+    color: white; padding: 1rem 1.5rem; border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transform: translateX(120%); transition: transform 0.4s ease;
+    z-index: 200; max-width: 320px;
+  }
+  .toast.show { transform: translateX(0); }
+
+  .whatsapp-float {
+    position: fixed; bottom: 24px; right: 24px; z-index: 100;
+    width: 60px; height: 60px; background: #25D366;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    transition: all 0.3s ease; animation: pulse-wa 2s infinite;
+  }
+  .whatsapp-float:hover { transform: scale(1.1) rotate(5deg); }
+  .whatsapp-float i { color: white; font-size: 28px; }
+
+  .section-tag {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.3em;
+    text-transform: uppercase; color: #F4A82C;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .section-tag::before {
+    content: ''; width: 40px; height: 1px; background: #F4A82C;
+  }
+
+  .corner-deco { position: relative; }
+  .corner-deco::before, .corner-deco::after {
+    content: ''; position: absolute; width: 24px; height: 24px;
+    border: 2px solid #F4A82C; pointer-events: none;
+    z-index: 2;
+  }
+  .corner-deco::before {
+    top: -2px; left: -2px; border-right: none; border-bottom: none;
+  }
+  .corner-deco::after {
+    bottom: -2px; right: -2px; border-left: none; border-top: none;
+  }
+
+  .cta-banner {
+    background: linear-gradient(135deg, rgba(14, 42, 71, 0.95) 0%, rgba(22, 61, 104, 0.9) 100%),
+                url('https://picsum.photos/seed/arka-cta-industrial/1600/600.jpg') center/cover;
+    position: relative; overflow: hidden;
+  }
+
+  .filter-btn {
+    font-family: 'Saira Condensed', sans-serif; letter-spacing: 0.1em;
+    text-transform: uppercase; font-weight: 600;
+    padding: 8px 18px; border: 1px solid rgba(43, 127, 190, 0.3);
+    color: rgba(232, 238, 245, 0.7); transition: all 0.3s;
+    background: transparent; cursor: pointer; font-size: 13px;
+  }
+  .filter-btn:hover { color: #F4A82C; border-color: #F4A82C; }
+  .filter-btn.active {
+    background: #F4A82C; color: #0E2A47; border-color: #F4A82C;
+  }
+
+  .stat-box {
+    border-left: 3px solid #F4A82C;
+    padding-left: 1.25rem;
+  }
+
+  .vertical-text {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+    letter-spacing: 0.4em;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: rgba(244, 168, 44, 0.6);
+  }
+
+  .why-card {
+    background: linear-gradient(180deg, rgba(22, 61, 104, 0.3) 0%, rgba(14, 42, 71, 0.1) 100%);
+    border: 1px solid rgba(43, 127, 190, 0.15);
+    transition: all 0.4s ease;
+    position: relative; overflow: hidden;
+  }
+  .why-card:hover {
+    border-color: rgba(244, 168, 44, 0.4);
+    transform: translateY(-6px);
+  }
+  .why-card .num {
+    font-family: 'Saira Condensed', sans-serif;
+    font-weight: 900; font-size: 80px; line-height: 1;
+    color: rgba(244, 168, 44, 0.08);
+    position: absolute; top: 10px; right: 20px;
+    pointer-events: none;
+  }
+
+  .floating-tag {
+    position: absolute; background: rgba(14, 42, 71, 0.9);
+    border: 1px solid #F4A82C; padding: 6px 12px;
+    backdrop-filter: blur(10px);
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    color: #F4A82C; font-weight: 600;
+    animation: float-tag 4s ease-in-out infinite;
+    z-index: 10;
+  }
+  @keyframes float-tag {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @media (max-width: 768px) {
+    .hero-title { font-size: 3rem !important; line-height: 1; }
+    .floating-tag { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background: rgba(6, 18, 36, 0.6); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(43, 127, 190, 0.1);">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+    <a href="#hero" class="flex items-center gap-3 group">
+      <div class="relative w-11 h-11 flex items-center justify-center bg-azul-oscuro border-2 border-naranja">
+        <div class="absolute inset-1 border border-orange-400/30"></div>
+        <span class="font-display font-black text-xl text-white relative z-10">A</span>
+        <span class="absolute -top-1 -right-1 w-2 h-2 bg-naranja pulse-dot rounded-full"></span>
+      </div>
+      <div class="leading-none">
+        <div class="font-display font-black text-2xl tracking-wider text-white">ARKA<span class="text-naranja">87</span></div>
+        <div class="font-mono text-[9px] tracking-[0.3em] text-blue-300/60 uppercase mt-1">Ingeniería Industrial</div>
+      </div>
+    </a>
+
+    <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-white">
+      <a href="#nosotros" class="hover:text-naranja transition">Nosotros</a>
+      <a href="#servicios" class="hover:text-naranja transition">Servicios</a>
+      <a href="#proyectos" class="hover:text-naranja transition">Proyectos</a>
+      <a href="#por-que" class="hover:text-naranja transition">Por qué elegirnos</a>
+      <a href="#contacto" class="hover:text-naranja transition">Contacto</a>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <a href="https://wa.me/584121234567?text=Hola%20ARKA%2087,%20quisiera%20solicitar%20un%20presupuesto" target="_blank" class="hidden md:inline-flex btn-primary px-5 py-2.5 text-sm gap-2 uppercase">
+        <i class="fa-brands fa-whatsapp text-base"></i> Presupuesto
+      </a>
+      <button id="burger" class="lg:hidden text-white text-2xl w-10 h-10 flex items-center justify-center" aria-label="Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div id="mobileMenu" class="mobile-menu fixed top-0 right-0 bottom-0 w-72 z-50 p-8 bg-[#061224]" style="border-left: 1px solid rgba(244, 168, 44, 0.3);">
+  <div class="flex justify-between items-center mb-12">
+    <span class="font-display font-black text-2xl text-naranja">MENÚ</span>
+    <button id="closeMenu" class="text-white text-2xl"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <nav class="flex flex-col gap-6 text-lg font-display font-semibold tracking-wider uppercase text-white">
+    <a href="#nosotros" class="mobile-link hover:text-naranja border-b border-blue-900/30 pb-3">Nosotros</a>
+    <a href="#servicios" class="mobile-link hover:text-naranja border-b border-blue-900/30 pb-3">Servicios</a>
+    <a href="#proyectos" class="mobile-link hover:text-naranja border-b border-blue-900/30 pb-3">Proyectos</a>
+    <a href="#por-que" class="mobile-link hover:text-naranja border-b border-blue-900/30 pb-3">Por qué elegirnos</a>
+    <a href="#contacto" class="mobile-link hover:text-naranja border-b border-blue-900/30 pb-3">Contacto</a>
+  </nav>
+</div>
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="hero-bg relative min-h-screen flex items-center pt-24 overflow-hidden">
+  <div class="absolute inset-0 blueprint-grid opacity-60"></div>
+  <div class="scan-line"></div>
+
+  <div class="hidden lg:block absolute left-6 top-1/2 -translate-y-1/2 vertical-text">
+    INVERSIONES ARKA 87 C.A · RIF J-40168139-5
+  </div>
+
+  <div class="hidden md:block floating-tag" style="top: 25%; right: 8%;">
+    <i class="fa-solid fa-circle-check mr-2"></i>ISO 9001 · Equipo Certificado
+  </div>
+  <div class="hidden md:block floating-tag" style="bottom: 30%; right: 12%; animation-delay: 1s;">
+    <i class="fa-solid fa-helmet-safety mr-2"></i>Cobertura Nacional
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative z-10 w-full">
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+
+      <div class="lg:col-span-7">
+        <div class="section-tag mb-6">
+          <span>Ingeniería · Construcción · Climatización</span>
+        </div>
+
+        <h1 class="hero-title font-display font-black text-white leading-[0.95] text-6xl md:text-7xl lg:text-8xl mb-6">
+          CONSTRUIMOS LA<br>
+          <span class="text-naranja">BASE</span> DE TU ÉXITO<br>
+          <span class="text-blue-400">EMPRESARIAL</span>
+        </h1>
+
+        <p class="text-lg text-blue-100/70 max-w-xl mb-10 leading-relaxed">
+          Constructora industrial venezolana con cobertura nacional. Edificaciones, climatización y automatización industrial con estándares de calidad que respaldan cada proyecto.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mb-16">
+          <a href="https://wa.me/584121234567?text=Hola%20ARKA%2087,%20quisiera%20solicitar%20un%20presupuesto" target="_blank" class="btn-primary px-8 py-4 text-base gap-3 uppercase">
+            <i class="fa-brands fa-whatsapp text-xl"></i> Solicitar Presupuesto
+          </a>
+          <a href="#servicios" class="btn-secondary px-8 py-4 text-base gap-3 uppercase">
+            Ver Servicios <i class="fa-solid fa-arrow-down text-xs"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="stat-box">
+            <div class="counter font-display font-black text-4xl md:text-5xl text-white" data-target="15">0</div>
+            <div class="font-mono text-[10px] tracking-widest text-naranja uppercase mt-1">Años experiencia</div>
+          </div>
+          <div class="stat-box">
+            <div class="counter font-display font-black text-4xl md:text-5xl text-white" data-target="12">0</div>
+            <div class="font-mono text-[10px] tracking-widest text-naranja uppercase mt-1">Estados cubiertos</div>
+          </div>
+          <div class="stat-box">
+            <div class="counter font-display font-black text-4xl md:text-5xl text-white" data-target="3">0</div>
+            <div class="font-mono text-[10px] tracking-widest text-naranja uppercase mt-1">Líneas servicio</div>
+          </div>
+          <div class="stat-box">
+            <div class="counter font-display font-black text-4xl md:text-5xl text-white" data-target="180">0</div>
+            <div class="font-mono text-[10px] tracking-widest text-naranja uppercase mt-1">Proyectos</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 hidden lg:block">
+        <div class="relative corner-deco">
+          <div class="absolute -top-4 -left-4 font-mono text-[10px] tracking-widest text-naranja bg-[#061224] px-2 py-1 z-10">// PROYECTO_072</div>
+          <img src="https://picsum.photos/seed/arka-hero-industrial/600/750.jpg" alt="Obra industrial ARKA 87" class="w-full h-[600px] object-cover relative z-0" loading="eager">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#061224] via-transparent to-transparent z-[1]"></div>
+
+          <div class="absolute bottom-4 left-4 right-4 p-4 z-[2]" style="background: rgba(6, 18, 36, 0.9); border-left: 3px solid #F4A82C; backdrop-filter: blur(10px);">
+            <div class="font-mono text-[10px] text-naranja tracking-widest mb-1">PROYECTO DESTACADO</div>
+            <div class="font-display font-bold text-lg text-white">Planta Industrial Valencia</div>
+            <div class="text-xs text-blue-200/60 mt-1">Construcción · Climatización · Automatización</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<section class="py-5 border-y border-blue-900/30 overflow-hidden bg-[#061224]">
+  <div class="flex overflow-hidden whitespace-nowrap">
+    <div class="marquee-track flex shrink-0 items-center">
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">CONSTRUCCIÓN INDUSTRIAL</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">CLIMATIZACIÓN INDUSTRIAL</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">AUTOMATIZACIÓN</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">SISTEMAS VRF</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">CHILLERS</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+    </div>
+    <div class="marquee-track flex shrink-0 items-center" aria-hidden="true">
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">CONSTRUCCIÓN INDUSTRIAL</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">CLIMATIZACIÓN INDUSTRIAL</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">AUTOMATIZACIÓN</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">SISTEMAS VRF</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+      <span class="font-display font-bold text-3xl text-blue-300/30 mx-8 tracking-wider">CHILLERS</span>
+      <span class="font-display font-bold text-3xl text-naranja mx-8 tracking-wider">·</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NOSOTROS ============ -->
+<section id="nosotros" class="py-24 relative">
+  <div class="absolute inset-0 blueprint-grid opacity-40"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
+
+    <div class="grid lg:grid-cols-12 gap-12 items-start">
+
+      <div class="lg:col-span-7 reveal">
+        <div class="section-tag mb-6">
+          <span>01 · Sobre Nosotros</span>
+        </div>
+        <h2 class="font-display font-black text-5xl md:text-6xl text-white leading-[0.95] mb-6">
+          INGENIERÍA QUE<br>
+          <span class="text-naranja">RESPALDA</span> TU<br>
+          OPERACIÓN
+        </h2>
+        <p class="text-blue-100/70 text-lg leading-relaxed mb-6">
+          Inversiones ARKA 87 C.A es una empresa venezolana de ingeniería y construcción industrial con sede en Caracas y operaciones a nivel nacional. Operamos bajo estándares de calidad que nos permiten consolidarnos hacia 2028 como referente nacional en obras de alta capacidad técnica.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-4 mt-8">
+          <div class="p-5 border border-blue-700/20 bg-blue-900/10 transition hover:border-naranja">
+            <div class="w-10 h-10 flex items-center justify-center mb-3 bg-naranja text-azul-oscuro">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg uppercase tracking-wide text-white mb-2">Misión</h3>
+            <p class="text-sm text-blue-100/60 leading-relaxed">Brindar soluciones de ingeniería con altos estándares de calidad.</p>
+          </div>
+          <div class="p-5 border border-blue-700/20 bg-blue-900/10 transition hover:border-naranja">
+            <div class="w-10 h-10 flex items-center justify-center mb-3 bg-naranja text-azul-oscuro">
+              <i class="fa-solid fa-eye"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg uppercase tracking-wide text-white mb-2">Visión 2028</h3>
+            <p class="text-sm text-blue-100/60 leading-relaxed">Ser empresa de reconocimiento nacional por obras de calidad.</p>
+          </div>
+          <div class="p-5 border border-blue-700/20 bg-blue-900/10 transition hover:border-naranja">
+            <div class="w-10 h-10 flex items-center justify-center mb-3 bg-naranja text-azul-oscuro">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg uppercase tracking-wide text-white mb-2">Valores</h3>
+            <p class="text-sm text-blue-100/60 leading-relaxed">Integridad, compromiso técnico, puntualidad y mejora continua.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 reveal reveal-delay-2">
+        <div class="corner-deco p-6 bg-[#0a1a2e]/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-xs text-naranja tracking-widest">// COBERTURA_NACIONAL</span>
+            <span class="font-mono text-xs text-blue-300/60">VEN-2025</span>
+          </div>
+
+          <div class="relative w-full aspect-[4/3] mb-4 bg-[#0E2A47]/40">
+            <svg viewBox="0 0 400 300" class="w-full h-full absolute inset-0" preserveAspectRatio="xMidYMid meet">
+              <path d="M 50 180 Q 60 140 90 130 L 130 110 Q 160 95 200 100 L 250 90 Q 290 85 320 100 L 350 120 Q 365 140 360 165 L 350 195 Q 330 215 300 220 L 260 230 Q 220 235 180 230 L 140 225 Q 100 220 70 210 Q 55 200 50 180 Z"
+                    fill="rgba(43, 127, 190, 0.15)" stroke="rgba(43, 127, 190, 0.6)" stroke-width="1.5"/>
+              <line x1="0" y1="75" x2="400" y2="75" stroke="rgba(244, 168, 44, 0.1)" stroke-width="0.5" stroke-dasharray="2,4"/>
+              <line x1="0" y1="150" x2="400" y2="150" stroke="rgba(244, 168, 44, 0.1)" stroke-width="0.5" stroke-dasharray="2,4"/>
+              <line x1="0" y1="225" x2="400" y2="225" stroke="rgba(244, 168, 44, 0.1)" stroke-width="0.5" stroke-dasharray="2,4"/>
+              <line x1="100" y1="0" x2="100" y2="300" stroke="rgba(244, 168, 44, 0.1)" stroke-width="0.5" stroke-dasharray="2,4"/>
+              <line x1="200" y1="0" x2="200" y2="300" stroke="rgba(244, 168, 44, 0.1)" stroke-width="0.5" stroke-dasharray="2,4"/>
+              <line x1="300" y1="0" x2="300" y2="300" stroke="rgba(244, 168, 44, 0.1)" stroke-width="0.5" stroke-dasharray="2,4"/>
+            </svg>
+            <div class="map-dot" style="top: 55%; left: 35%;"><span class="label">CARACAS</span></div>
+            <div class="map-dot" style="top: 60%; left: 28%;"><span class="label">VALENCIA</span></div>
+            <div class="map-dot" style="top: 65%; left: 22%;"><span class="label">MARACAY</span></div>
+            <div class="map-dot" style="top: 80%; left: 50%;"><span class="label">CIUDAD BOLÍVAR</span></div>
+            <div class="map-dot" style="top: 30%; left: 65%;"><span class="label">MARACAIBO</span></div>
+            <div class="map-dot" style="top: 75%; left: 80%;"><span class="label">PUERTO LA CRUZ</span></div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 text-center pt-4 border-t border-blue-900/40">
+            <div>
+              <div class="font-display font-black text-2xl text-naranja">12+</div>
+              <div class="font-mono text-[9px] text-blue-300/60 tracking-widest uppercase">Estados</div>
+            </div>
+            <div>
+              <div class="font-display font-black text-2xl text-naranja">3</div>
+              <div class="font-mono text-[9px] text-blue-300/60 tracking-widest uppercase">Sedes</div>
+            </div>
+            <div>
+              <div class="font-display font-black text-2xl text-naranja">24/7</div>
+              <div class="font-mono text-[9px] text-blue-300/60 tracking-widest uppercase">Soporte</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section id="servicios" class="py-24 relative bg-[#061224]">
+  <div class="absolute inset-0 blueprint-grid opacity-30"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
+
+    <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+      <div class="section-tag justify-center mb-6" style="display: inline-flex;">
+        <span>02 · Líneas de Servicio</span>
+      </div>
+      <h2 class="font-display font-black text-5xl md:text-6xl text-white leading-[0.95] mb-4">
+        TRES ÁREAS, <span class="text-naranja">UNA SOLUCIÓN</span><br>
+        INTEGRAL PARA TU INDUSTRIA
+      </h2>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-6">
+
+      <div class="service-card p-8 reveal">
+        <div class="flex items-start justify-between mb-6">
+          <div class="icon-wrap w-14 h-14 flex items-center justify-center text-2xl" style="background: rgba(244, 168, 44, 0.15); color: #F4A82C;">
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <span class="font-mono text-xs text-blue-300/40">/01</span>
+        </div>
+        <h3 class="font-display font-black text-3xl text-white uppercase mb-3 tracking-wide">Construcción</h3>
+        <p class="text-blue-100/60 text-sm mb-6 leading-relaxed">Edificaciones comerciales e industriales, obras de vialidad y proyectos a medida con supervisión técnica permanente.</p>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Edificaciones comerciales e industriales</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Obras de vialidad y urbanismo</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Proyectos a medida</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Remodelaciones industriales</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Mantenimiento de plantas físicas</li>
+        </ul>
+        <a href="#contacto" class="inline-flex items-center gap-2 mt-8 text-naranja font-display font-semibold uppercase text-sm tracking-wider hover:gap-3 transition-all">
+          Consultar esta área <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <div class="service-card p-8 reveal reveal-delay-1">
+        <div class="flex items-start justify-between mb-6">
+          <div class="icon-wrap w-14 h-14 flex items-center justify-center text-2xl" style="background: rgba(244, 168, 44, 0.15); color: #F4A82C;">
+            <i class="fa-solid fa-snowflake"></i>
+          </div>
+          <span class="font-mono text-xs text-blue-300/40">/02</span>
+        </div>
+        <h3 class="font-display font-black text-3xl text-white uppercase mb-3 tracking-wide">Climatización Industrial</h3>
+        <p class="text-blue-100/60 text-sm mb-6 leading-relaxed">Instalación y mantenimiento de sistemas de aire acondicionado industrial con gases refrigerantes eco-friendly.</p>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Manejadoras de aire</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Sistemas VRF y VRV</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Equipos de precisión</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Chillers industriales</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Luces UV y filtración</li>
+        </ul>
+        <a href="#contacto" class="inline-flex items-center gap-2 mt-8 text-naranja font-display font-semibold uppercase text-sm tracking-wider hover:gap-3 transition-all">
+          Consultar esta área <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <div class="service-card p-8 reveal reveal-delay-2">
+        <div class="flex items-start justify-between mb-6">
+          <div class="icon-wrap w-14 h-14 flex items-center justify-center text-2xl" style="background: rgba(244, 168, 44, 0.15); color: #F4A82C;">
+            <i class="fa-solid fa-microchip"></i>
+          </div>
+          <span class="font-mono text-xs text-blue-300/40">/03</span>
+        </div>
+        <h3 class="font-display font-black text-3xl text-white uppercase mb-3 tracking-wide">Automatización Industrial</h3>
+        <p class="text-blue-100/60 text-sm mb-6 leading-relaxed">Ingeniería eléctrica, civil y electrónica para sistemas de control centralizado y gestión de información industrial.</p>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Ingeniería eléctrica y civil</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Sistemas de control centralizado</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Gestión de información industrial</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Mantenimientos especializados</li>
+          <li class="flex items-start gap-3 text-blue-100/80"><i class="fa-solid fa-angle-right text-naranja mt-1 text-xs"></i>Integración de sistemas</li>
+        </ul>
+        <a href="#contacto" class="inline-flex items-center gap-2 mt-8 text-naranja font-display font-semibold uppercase text-sm tracking-wider hover:gap-3 transition-all">
+          Consultar esta área <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROYECTOS ============ -->
+<section id="proyectos" class="py-24 relative">
+  <div class="absolute inset-0 blueprint-grid opacity-30"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
+
+    <div class="flex flex-wrap items-end justify-between gap-6 mb-12 reveal">
+      <div>
+        <div class="section-tag mb-6">
+          <span>03 · Portafolio</span>
+        </div>
+        <h2 class="font-display font-black text-5xl md:text-6xl text-white leading-[0.95]">
+          OBRAS QUE <span class="text-naranja">HABLAN</span><br>
+          POR NOSOTROS
+        </h2>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap gap-3 mb-8 reveal">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="construccion">Construcción</button>
+      <button class="filter-btn" data-filter="climatizacion">Climatización</button>
+      <button class="filter-btn" data-filter="automatizacion">Automatización</button>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 reveal">
+
+      <div class="project-card aspect-[4/5]" data-category="construccion">
+        <span class="project-tag">Construcción</span>
+        <img src="https://picsum.photos/seed/arka-proj-1/600/750.jpg" alt="Proyecto construcción industrial" loading="lazy">
+        <div class="project-overlay">
+          <div>
+            <div class="font-mono text-[10px] text-naranja mb-1">PRJ-001 · CARACAS</div>
+            <h3 class="font-display font-bold text-xl text-white">Nave Industrial San Vicente</h3>
+            <p class="text-blue-100/60 text-xs mt-1">Estructura metálica · 1.200 m²</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card aspect-[4/5]" data-category="climatizacion">
+        <span class="project-tag">Climatización</span>
+        <img src="https://picsum.photos/seed/arka-proj-2/600/750.jpg" alt="Proyecto climatización" loading="lazy">
+        <div class="project-overlay">
+          <div>
+            <div class="font-mono text-[10px] text-naranja mb-1">PRJ-002 · VALENCIA</div>
+            <h3 class="font-display font-bold text-xl text-white">Sistema VRF Planta Procesadora</h3>
+            <p class="text-blue-100/60 text-xs mt-1">Manejadoras · Chillers · 350 TR</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card aspect-[4/5]" data-category="automatizacion">
+        <span class="project-tag">Automatización</span>
+        <img src="https://picsum.photos/seed/arka-proj-3/600/750.jpg" alt="Proyecto automatización" loading="lazy">
+        <div class="project-overlay">
+          <div>
+            <div class="font-mono text-[10px] text-naranja mb-1">PRJ-003 · MARACAY</div>
+            <h3 class="font-display font-bold text-xl text-white">Control Centralizado Logística</h3>
+            <p class="text-blue-100/60 text-xs mt-1">SCADA · 80 puntos de control</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card aspect-[4/5]" data-category="construccion">
+        <span class="project-tag">Construcción</span>
+        <img src="https://picsum.photos/seed/arka-proj-4/600/750.jpg" alt="Obra vialidad" loading="lazy">
+        <div class="project-overlay">
+          <div>
+            <div class="font-mono text-[10px] text-naranja mb-1">PRJ-004 · CARABOBO</div>
+            <h3 class="font-display font-bold text-xl text-white">Vialidad Industrial Zona Franca</h3>
+            <p class="text-blue-100/60 text-xs mt-1">Pavimento rígido · 2.5 km</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card aspect-[4/5]" data-category="climatizacion">
+        <span class="project-tag">Climatización</span>
+        <img src="https://picsum.photos/seed/arka-proj-5/600/750.jpg" alt="Aire acondicionado industrial" loading="lazy">
+        <div class="project-overlay">
+          <div>
+            <div class="font-mono text-[10px] text-naranja mb-1">PRJ-005 · CARACAS</div>
+            <h3 class="font-display font-bold text-xl text-white">Climatización Data Center</h3>
+            <p class="text-blue-100/60 text-xs mt-1">Precisión · 24°C ±1°C</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card aspect-[4/5]" data-category="automatizacion">
+        <span class="project-tag">Automatización</span>
+        <img src="https://picsum.photos/seed/arka-proj-6/600/750.jpg" alt="Automatización industrial" loading="lazy">
+        <div class="project-overlay">
+          <div>
+            <div class="font-mono text-[10px] text-naranja mb-1">PRJ-006 · ARAGUA</div>
+            <h3 class="font-display font-bold text-xl text-white">Tableros PLC Planta Alimentos</h3>
+            <p class="text-blue-100/60 text-xs mt-1">Siemens · 12 tableros</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ POR QUÉ ELEGIRNOS ============ -->
+<section id="por-que" class="py-24 relative bg-[#061224]">
+  <div class="absolute inset-0 blueprint-grid opacity-30"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
+
+    <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+      <div class="section-tag justify-center mb-6" style="display: inline-flex;">
+        <span>04 · Ventajas Competitivas</span>
+      </div>
+      <h2 class="font-display font-black text-5xl md:text-6xl text-white leading-[0.95]">
+        POR QUÉ EMPRESAS<br>
+        <span class="text-naranja">ELIGEN ARKA 87</span>
+      </h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+      <div class="why-card p-8 reveal">
+        <span class="num">01</span>
+        <div class="w-12 h-12 flex items-center justify-center mb-5 text-xl relative z-10" style="background: rgba(244, 168, 44, 0.15); color: #F4A82C;">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl uppercase tracking-wide text-white mb-3 relative z-10">Cobertura Nacional</h3>
+        <p class="text-blue-100/60 text-sm leading-relaxed relative z-10">Operaciones en Caracas, Maracay, Valencia, Maracaibo y otras ciudades principales del país.</p>
+      </div>
+
+      <div class="why-card p-8 reveal reveal-delay-1">
+        <span class="num">02</span>
+        <div class="w-12 h-12 flex items-center justify-center mb-5 text-xl relative z-10" style="background: rgba(244, 168, 44, 0.15); color: #F4A82C;">
+          <i class="fa-solid fa-bolt"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl uppercase tracking-wide text-white mb-3 relative z-10">Respuesta Rápida</h3>
+        <p class="text-blue-100/60 text-sm leading-relaxed relative z-10">Atención comercial en menos de 24 horas y equipos técnicos disponibles para emergencias.</p>
+      </div>
+
+      <div class="why-card p-8 reveal reveal-delay-2">
+        <span class="num">03</span>
+        <div class="w-12 h-12 flex items-center justify-center mb-5 text-xl relative z-10" style="background: rgba(244, 168, 44, 0.15); color: #F4A82C;">
+          <i class="fa-solid fa-leaf"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl uppercase tracking-wide text-white mb-3 relative z-10">Prácticas Eco-Friendly</h3>
+        <p class="text-blue-100/60 text-sm leading-relaxed relative z-10">Uso de gases refrigerantes eco-friendly y procesos constructivos sostenibles.</p>
+      </div>
+
+      <div class="why-card p-8 reveal">
+        <span class="num">04</span>
+        <div class="w-12 h-12 flex items-center justify-center mb-5 text-xl relative z-10" style="background: rgba(244, 168, 44, 0.15); color: #F4A82C;">
+          <i class="fa-solid fa-certificate"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl uppercase tracking-wide text-white mb-3 relative z-10">Equipo Certificado</h3>
+        <p class="text-blue-100/60 text-sm leading-relaxed relative z-10">Ingenieros y técnicos con certificaciones vigentes en electricidad, refrigeración y automatización.</p>
+      </div>
+
+      <div class="why-card p-8 reveal reveal-delay-1">
+        <span class="num">05</span>
+        <div class="w-12 h-12 flex items-center justify-center mb-5 text-xl relative z-10" style="background: rgba(244, 168, 44, 0.15); color: #F4A82C;">
+          <i class="fa-solid fa-handshake"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl uppercase tracking-wide text-white mb-3 relative z-10">Soluciones Integrales</h3>
+        <p class="text-blue-100/60 text-sm leading-relaxed relative z-10">Un solo proveedor para construcción, climatización y automatización. Menos coordinación, más resultados.</p>
+      </div>
+
+      <div class="why-card p-8 reveal reveal-delay-2">
+        <span class="num">06</span>
+        <div class="w-12 h-12 flex items-center justify-center mb-5 text-xl relative z-10" style="background: rgba(244, 168, 44, 0.15); color: #F4A82C;">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+        <h3 class="font-display font-bold text-xl uppercase tracking-wide text-white mb-3 relative z-10">Visión 2028</h3>
+        <p class="text-blue-100/60 text-sm leading-relaxed relative z-10">Crecemos con cada cliente. Nuestra meta: ser referente nacional en obras de altos estándares.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="cta-banner py-20 relative">
+  <div class="absolute inset-0 blueprint-grid opacity-30"></div>
+  <div class="max-w-5xl mx-auto px-6 lg:px-10 relative text-center reveal">
+    <div class="inline-flex items-center gap-3 mb-6 px-4 py-2" style="background: rgba(244, 168, 44, 0.15); border: 1px solid #F4A82C;">
+      <span class="w-2 h-2 bg-naranja pulse-dot rounded-full"></span>
+      <span class="font-mono text-xs text-naranja tracking-widest uppercase">Disponibilidad inmediata</span>
+    </div>
+    <h2 class="font-display font-black text-4xl md:text-6xl text-white leading-[0.95] mb-6">
+      ¿TIENES UN PROYECTO<br>
+      <span class="text-naranja">EN MENTE?</span>
+    </h2>
+    <p class="text-blue-100/80 text-lg max-w-2xl mx-auto mb-10">
+      Conversemos. Te acompañamos desde la evaluación técnica hasta la ejecución final. Respuesta comercial en menos de 24 horas hábiles.
+    </p>
+    <div class="flex flex-wrap gap-4 justify-center">
+      <a href="https://wa.me/584121234567?text=Hola%20ARKA%2087,%20quisiera%20solicitar%20un%20presupuesto" target="_blank" class="btn-primary px-10 py-4 text-base gap-3 uppercase">
+        <i class="fa-brands fa-whatsapp text-xl"></i> Iniciar Conversación
+      </a>
+      <a href="#contacto" class="btn-secondary px-10 py-4 text-base gap-3 uppercase">
+        Llenar Formulario <i class="fa-solid fa-arrow-right text-xs"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section id="contacto" class="py-24 relative">
+  <div class="absolute inset-0 blueprint-grid opacity-30"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
+
+    <div class="grid lg:grid-cols-12 gap-12">
+
+      <div class="lg:col-span-7 reveal">
+        <div class="section-tag mb-6">
+          <span>05 · Contacto Comercial</span>
+        </div>
+        <h2 class="font-display font-black text-5xl md:text-6xl text-white leading-[0.95] mb-6">
+          SOLICITA TU<br>
+          <span class="text-naranja">PRESUPUESTO</span>
+        </h2>
+        <p class="text-blue-100/60 mb-10">Completa el formulario. Nuestro equipo comercial te contactará en menos de 24 horas hábiles.</p>
+
+        <form id="contactForm" class="space-y-5">
+
+          <div class="grid md:grid-cols-2 gap-5">
+            <div>
+              <label class="form-label block mb-2">Nombre *</label>
+              <input type="text" name="nombre" required class="form-input px-4 py-3" placeholder="Tu nombre completo">
+            </div>
+            <div>
+              <label class="form-label block mb-2">Empresa *</label>
+              <input type="text" name="empresa" required class="form-input px-4 py-3" placeholder="Razón social de tu empresa">
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-5">
+            <div>
+              <label class="form-label block mb-2">Teléfono *</label>
+              <input type="tel" name="telefono" required class="form-input px-4 py-3" placeholder="+58 412-XXXXXXX">
+            </div>
+            <div>
+              <label class="form-label block mb-2">Email *</label>
+              <input type="email" name="email" required class="form-input px-4 py-3" placeholder="tu@empresa.com">
+            </div>
+          </div>
+
+          <div>
+            <label class="form-label block mb-2">Servicio de interés *</label>
+            <select name="servicio" required class="form-input px-4 py-3">
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option value="construccion">Construcción Industrial</option>
+              <option value="climatizacion">Climatización Industrial</option>
+              <option value="automatizacion">Automatización Industrial</option>
+              <option value="integral">Solución Integral (varias líneas)</option>
+              <option value="mantenimiento">Mantenimiento</option>
+              <option value="otro">Otro / No estoy seguro</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="form-label block mb-2">Mensaje</label>
+            <textarea name="mensaje" rows="5" class="form-input px-4 py-3" placeholder="Cuéntanos brevemente sobre tu proyecto: ubicación, alcance estimado, plazos, etc."></textarea>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <button type="submit" class="btn-primary px-10 py-4 text-base gap-3 uppercase">
+              <i class="fa-solid fa-paper-plane"></i> Enviar Solicitud
+            </button>
+            <p class="text-xs text-blue-100/40 font-mono">Al enviar aceptas ser contactado por nuestro equipo comercial.</p>
+          </div>
+
+        </form>
+      </div>
+
+      <div class="lg:col-span-5 reveal reveal-delay-1">
+        <div class="corner-deco p-8 bg-[#0a1a2e]/60 h-full">
+          <h3 class="font-display font-bold text-2xl text-white uppercase mb-8 tracking-wide">Información Directa</h3>
+
+          <div class="space-y-7">
+            <div class="flex gap-4">
+              <div class="w-11 h-11 shrink-0 flex items-center justify-center bg-naranja text-azul-oscuro">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <div class="font-mono text-[10px] tracking-widest text-naranja uppercase mb-1">Sede Principal</div>
+                <p class="text-white font-medium">Av. Urdaneta, La Candelaria</p>
+                <p class="text-blue-100/60 text-sm">Caracas, Distrito Capital · Venezuela</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="w-11 h-11 shrink-0 flex items-center justify-center bg-naranja text-azul-oscuro">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <div class="font-mono text-[10px] tracking-widest text-naranja uppercase mb-1">Teléfonos</div>
+                <p class="text-white font-medium">+58 412-123 4567</p>
+                <p class="text-blue-100/60 text-sm">+58 212-XXX XXXX (oficina)</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="w-11 h-11 shrink-0 flex items-center justify-center bg-naranja text-azul-oscuro">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <div class="font-mono text-[10px] tracking-widest text-naranja uppercase mb-1">Email</div>
+                <p class="text-white font-medium">Arka87_@hotmail.com</p>
+                <p class="text-blue-100/60 text-sm">Respuesta en 24h hábiles</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="w-11 h-11 shrink-0 flex items-center justify-center bg-naranja text-azul-oscuro">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+              <div>
+                <div class="font-mono text-[10px] tracking-widest text-naranja uppercase mb-1">Instagram</div>
+                <a href="https://instagram.com/arka_servicios" target="_blank" class="text-white font-medium hover:text-naranja transition">@arka_servicios</a>
+                <p class="text-blue-100/60 text-sm">Catálogo y proyectos en curso</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-blue-900/40">
+            <div class="font-mono text-[10px] tracking-widest text-naranja uppercase mb-2">Horario Comercial</div>
+            <p class="text-white text-sm">Lunes a Viernes · 8:00 AM - 5:00 PM</p>
+            <p class="text-blue-100/60 text-sm">Soporte de emergencias 24/7 para clientes con contrato</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="relative pt-16 pb-8 bg-[#061224]" style="border-top: 1px solid rgba(244, 168, 44, 0.2);">
+  <div class="absolute inset-0 blueprint-grid opacity-20"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+      <div class="lg:col-span-1">
+        <div class="flex items-center gap-3 mb-5">
+          <div class="relative w-11 h-11 flex items-center justify-center bg-azul-oscuro border-2 border-naranja">
+            <span class="font-display font-black text-xl text-white">A</span>
+          </div>
+          <div>
+            <div class="font-display font-black text-2xl tracking-wider text-white">ARKA<span class="text-naranja">87</span></div>
+            <div class="font-mono text-[9px] tracking-[0.3em] text-blue-300/60 uppercase">Ingeniería Industrial</div>
+          </div>
+        </div>
+        <p class="text-blue-100/60 text-sm leading-relaxed mb-5">Constructora industrial venezolana con cobertura nacional. Construimos, climatizamos y automatizamos la industria.</p>
+        <div class="flex gap-3">
+          <a href="https://wa.me/584121234567" target="_blank" class="w-9 h-9 flex items-center justify-center border border-blue-700/40 hover:border-naranja hover:text-naranja transition text-blue-200/70"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://instagram.com/arka_servicios" target="_blank" class="w-9 h-9 flex items-center justify-center border border-blue-700/40 hover:border-naranja hover:text-naranja transition text-blue-200/70"><i class="fa-brands fa-instagram"></i></a>
+          <a href="mailto:Arka87_@hotmail.com" class="w-9 h-9 flex items-center justify-center border border-blue-700/40 hover:border-naranja hover:text-naranja transition text-blue-200/70"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-sm uppercase tracking-widest text-naranja mb-5">Navegación</h4>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#nosotros" class="text-blue-100/60 hover:text-naranja transition">Nosotros</a></li>
+          <li><a href="#servicios" class="text-blue-100/60 hover:text-naranja transition">Servicios</a></li>
+          <li><a href="#proyectos" class="text-blue-100/60 hover:text-naranja transition">Proyectos</a></li>
+          <li><a href="#por-que" class="text-blue-100/60 hover:text-naranja transition">Por qué elegirnos</a></li>
+          <li><a href="#contacto" class="text-blue-100/60 hover:text-naranja transition">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-sm uppercase tracking-widest text-naranja mb-5">Servicios</h4>
+        <ul class="space-y-3 text-sm text-blue-100/60">
+          <li>Construcción Industrial</li>
+          <li>Climatización Industrial</li>
+          <li>Automatización Industrial</li>
+          <li>Mantenimiento de Plantas</li>
+          <li>Obras de Vialidad</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-sm uppercase tracking-widest text-naranja mb-5">Datos Legales</h4>
+        <ul class="space-y-3 text-sm text-blue-100/60">
+          <li><span class="text-blue-300/50 font-mono text-[10px] tracking-widest uppercase block">Razón Social</span>Inversiones ARKA 87 C.A</li>
+          <li><span class="text-blue-300/50 font-mono text-[10px] tracking-widest uppercase block">RIF</span>J-40168139-5</li>
+          <li><span class="text-blue-300/50 font-mono text-[10px] tracking-widest uppercase block">Sede</span>Av. Urdaneta, La Candelaria</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="pt-8 border-t border-blue-900/40 flex flex-wrap justify-between items-center gap-4 text-xs text-blue-300/40 font-mono">
+      <p>© 2025 Inversiones ARKA 87 C.A · Todos los derechos reservados</p>
+      <p>Sitio optimizado para conversión B2B · Hecho en Venezuela</p>
+    </div>
+
+  </div>
+</footer>
+
+<!-- WhatsApp float -->
+<a href="https://wa.me/584121234567?text=Hola%20ARKA%2087,%20quisiera%20solicitar%20un%20presupuesto" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- Toast -->
+<div id="toast" class="toast">
+  <div class="flex items-start gap-3">
+    <i class="fa-solid fa-circle-check text-naranja text-xl mt-0.5"></i>
+    <div>
+      <div class="font-display font-bold text-white uppercase tracking-wide text-sm">Solicitud enviada</div>
+      <div class="text-blue-100/70 text-sm mt-1">Te contactaremos en menos de 24 horas hábiles.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  const closeMenu = document.getElementById('closeMenu');
+  const mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', () => mobileMenu.classList.add('open'));
+  closeMenu.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  // Navbar scroll effect
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) {
+      navbar.style.background = 'rgba(6, 18, 36, 0.95)';
+      navbar.style.boxShadow = '0 4px 30px rgba(0,0,0,0.3)';
+    } else {
+      navbar.style.background = 'rgba(6, 18, 36, 0.6)';
+      navbar.style.boxShadow = 'none';
+    }
+  });
+
+  // Reveal on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        if (entry.target.querySelector('.counter')) {
+          entry.target.querySelectorAll('.counter').forEach(animateCounter);
+        }
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Animate hero counters immediately on load
+  setTimeout(() => {
+    document.querySelectorAll('#hero .counter').forEach(animateCounter);
+  }, 500);
+
+  function animateCounter(el) {
+    if (el.dataset.animated) return;
+    el.dataset.animated = 'true';
+    const target = parseInt(el.dataset.target);
+    const duration = 2000;
+    const start = performance.now();
+    const update = (now) => {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.floor(target * eased);
+      if (progress < 1) requestAnimationFrame(update);
+      else el.textContent = target;
+    };
+    requestAnimationFrame(update);
+  }
+
+  // Project filters
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      projectCards.forEach(card => {
+        if (filter === 'all' || card.dataset.category === filter) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // Contact form
+  const form = document.getElementById('contactForm');
+  const toast = document.getElementById('toast');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 4000);
+    
+    // Redirect to WhatsApp with prefilled message
+    const data = new FormData(form);
+    const nombre = data.get('nombre') || '';
+    const empresa = data.get('empresa') || '';
+    const servicio = data.get('servicio') || '';
+    const msg = `Hola ARKA 87, soy ${nombre} de ${empresa}. Me interesa: ${servicio}.`;
+    setTimeout(() => {
+      window.open(`https://wa.me/584121234567?text=${encodeURIComponent(msg)}`, '_blank');
+    }, 800);
+    
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
